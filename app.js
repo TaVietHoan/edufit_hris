@@ -886,7 +886,7 @@ async function enterAuthenticatedApp(sessionInfo) {
   }
 
   const bundle = await callApi('GET_INITIAL_BUNDLE', { knownVersions: APP_STORE.versions || {} }, {
-    loadingText: 'Đang tải & lưu đệm dữ liệu lên trình duyệt (lần sau mở tức thì)...'
+    loadingText: 'Đang tải dữ liệu...'
   });
   hydrateStoreFromBundle(bundle);
   if (APP_STATE.session && APP_STATE.session.user && APP_STATE.session.user.MustChangePassword) {
