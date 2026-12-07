@@ -1,4 +1,4 @@
-const GAS_WEB_APP_URL = 'https://script.google.com/a/macros/educo.edu.vn/s/AKfycbzJ7QKSJ2TkESHWynRKstp_S1bjsSXD6cqQPcwhiLehDXQVDvHYu0zDApEToPyNaHOXJA/exec';
+const GAS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbzJ7QKSJ2TkESHWynRKstp_S1bjsSXD6cqQPcwhiLehDXQVDvHYu0zDApEToPyNaHOXJA/exec';
 
 const TOKEN_STORAGE_KEY = 'hris_session_token_v1';
 const API_URL_STORAGE_KEY = 'hris_gas_api_url_v1';
